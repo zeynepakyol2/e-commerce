@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.img-title {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+
+}
+
+.detail-image {
+  width: 450px;
+  height: 520px;
+
+}
+
+.basket-button {
+  border-radius: 20px;
+  background-color: #ec9f2d;
+  color: white;
+  width: 100px;
+  height: 40px;
+  border: none;
+}
+
+.basket-button:hover {
+  cursor: pointer;
+  background-color: rgb(236, 174, 82);
+  transition: all 0.3s;
+}
